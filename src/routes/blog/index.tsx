@@ -20,6 +20,14 @@ export const Route = createFileRoute("/blog/")({
 
 const posts = [
   {
+    slug: "physical-ai-data-trust",
+    title: "Physical AI Has a Data Trust Problem. We're Building Lethe to Address It.",
+    dek: "Robotic training datasets need more than compatible file formats. Why integrity, privacy inspection and verifiable provenance matter before training.",
+    date: "2026-12-09",
+    tag: "physical ai",
+    cta: "Read the article →",
+  },
+  {
     slug: "why-a-cloud-guardrail-is-a-contradiction",
     title: "Why a cloud guardrail is a contradiction",
     dek: "To protect you, most AI security tools ask you to send them exactly what you are trying to protect. Why trust should be unnecessary, and why Cerbère AG is self-hosted by design.",
